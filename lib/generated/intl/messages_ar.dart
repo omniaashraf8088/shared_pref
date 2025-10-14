@@ -33,6 +33,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "added": MessageLookupByLibrary.simpleMessage("أضيف"),
     "addedToFavorites": MessageLookupByLibrary.simpleMessage("أضيف للمفضلة"),
     "adjustTextSize": MessageLookupByLibrary.simpleMessage("ضبط حجم النص"),
+    "age": MessageLookupByLibrary.simpleMessage("العمر"),
     "allowLocationAccess": MessageLookupByLibrary.simpleMessage(
       "السماح بالوصول للموقع",
     ),
@@ -107,6 +108,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "فشل في حفظ السجل",
     ),
     "favorites": MessageLookupByLibrary.simpleMessage("المفضلة"),
+    "feed": MessageLookupByLibrary.simpleMessage("إطعام"),
     "flutterAppDescription": MessageLookupByLibrary.simpleMessage(
       "تطبيق فلاتر يوضح وظائف التفضيلات المشتركة.",
     ),
@@ -151,6 +153,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "passwordChangedSuccessfully": MessageLookupByLibrary.simpleMessage(
       "تم تغيير كلمة المرور بنجاح",
     ),
+    "pet": MessageLookupByLibrary.simpleMessage("مداعبة"),
     "phone": MessageLookupByLibrary.simpleMessage("الهاتف"),
     "preferences": MessageLookupByLibrary.simpleMessage("التفضيلات"),
     "privacySettings": MessageLookupByLibrary.simpleMessage("إعدادات الخصوصية"),
@@ -199,6 +202,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "sharedPreferencesDemo": MessageLookupByLibrary.simpleMessage(
       "تطبيق عرض التفضيلات المشتركة",
     ),
+    "status": MessageLookupByLibrary.simpleMessage("الحالة"),
     "storage": MessageLookupByLibrary.simpleMessage("التخزين"),
     "storageInfo": MessageLookupByLibrary.simpleMessage("معلومات التخزين"),
     "support": MessageLookupByLibrary.simpleMessage("الدعم"),
@@ -218,7 +222,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "version": MessageLookupByLibrary.simpleMessage("الإصدار: 1.0.0"),
     "viewProfile": MessageLookupByLibrary.simpleMessage("عرض ملفك الشخصي"),
     "viewed": MessageLookupByLibrary.simpleMessage("عُرض"),
+    "walk": MessageLookupByLibrary.simpleMessage("نزهة"),
     "welcome": MessageLookupByLibrary.simpleMessage("مرحباً!"),
+    "welcomeBack": MessageLookupByLibrary.simpleMessage("أهلاً وسهلاً!"),
     "yourActivityWillAppearHere": MessageLookupByLibrary.simpleMessage(
       "سيظهر نشاطك هنا",
     ),

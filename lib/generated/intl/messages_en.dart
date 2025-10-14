@@ -35,6 +35,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "added to favorites",
     ),
     "adjustTextSize": MessageLookupByLibrary.simpleMessage("Adjust text size"),
+    "age": MessageLookupByLibrary.simpleMessage("Age"),
     "allowLocationAccess": MessageLookupByLibrary.simpleMessage(
       "Allow location access",
     ),
@@ -97,6 +98,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Failed to save history",
     ),
     "favorites": MessageLookupByLibrary.simpleMessage("Favorites"),
+    "feed": MessageLookupByLibrary.simpleMessage("Feed"),
     "flutterAppDescription": MessageLookupByLibrary.simpleMessage(
       "A Flutter app demonstrating shared preferences functionality.",
     ),
@@ -143,6 +145,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "passwordChangedSuccessfully": MessageLookupByLibrary.simpleMessage(
       "Password changed successfully",
     ),
+    "pet": MessageLookupByLibrary.simpleMessage("Pet"),
     "phone": MessageLookupByLibrary.simpleMessage("Phone"),
     "preferences": MessageLookupByLibrary.simpleMessage("Preferences"),
     "privacySettings": MessageLookupByLibrary.simpleMessage("Privacy Settings"),
@@ -191,6 +194,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "sharedPreferencesDemo": MessageLookupByLibrary.simpleMessage(
       "Shared Preferences Demo App",
     ),
+    "status": MessageLookupByLibrary.simpleMessage("Status"),
     "storage": MessageLookupByLibrary.simpleMessage("Storage"),
     "storageInfo": MessageLookupByLibrary.simpleMessage("Storage Info"),
     "support": MessageLookupByLibrary.simpleMessage("Support"),
@@ -210,7 +214,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "version": MessageLookupByLibrary.simpleMessage("Version: 1.0.0"),
     "viewProfile": MessageLookupByLibrary.simpleMessage("View your profile"),
     "viewed": MessageLookupByLibrary.simpleMessage("Viewed"),
+    "walk": MessageLookupByLibrary.simpleMessage("Walk"),
     "welcome": MessageLookupByLibrary.simpleMessage("Welcome!"),
+    "welcomeBack": MessageLookupByLibrary.simpleMessage("Welcome Back!"),
     "yourActivityWillAppearHere": MessageLookupByLibrary.simpleMessage(
       "Your activity will appear here",
     ),

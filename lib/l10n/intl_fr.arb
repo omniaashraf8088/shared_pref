@@ -119,5 +119,11 @@
     "removedFromFavorites": "supprimé des favoris",
     "removeFromFavorites": "Supprimer des favoris",
     "failedToSaveFavorites": "Échec de la sauvegarde des favoris",
-    "failedToSaveHistory": "Échec de la sauvegarde de l'historique"
+    "failedToSaveHistory": "Échec de la sauvegarde de l'historique",
+    "age": "Âge",
+    "status": "Statut",
+    "feed": "Nourrir",
+    "pet": "Caresser",
+    "walk": "Promener",
+    "welcomeBack": "Content de vous revoir !"
 }

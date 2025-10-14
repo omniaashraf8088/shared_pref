@@ -119,5 +119,11 @@
     "removedFromFavorites": "أزيل من المفضلة",
     "removeFromFavorites": "إزالة من المفضلة",
     "failedToSaveFavorites": "فشل في حفظ المفضلة",
-    "failedToSaveHistory": "فشل في حفظ السجل"
+    "failedToSaveHistory": "فشل في حفظ السجل",
+    "age": "العمر",
+    "status": "الحالة",
+    "feed": "إطعام",
+    "pet": "مداعبة",
+    "walk": "نزهة",
+    "welcomeBack": "أهلاً وسهلاً!"
 }

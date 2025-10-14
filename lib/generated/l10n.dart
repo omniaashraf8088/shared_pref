@@ -996,6 +996,41 @@ class S {
       args: [],
     );
   }
+
+  /// `Age`
+  String get age {
+    return Intl.message('Age', name: 'age', desc: '', args: []);
+  }
+
+  /// `Status`
+  String get status {
+    return Intl.message('Status', name: 'status', desc: '', args: []);
+  }
+
+  /// `Feed`
+  String get feed {
+    return Intl.message('Feed', name: 'feed', desc: '', args: []);
+  }
+
+  /// `Pet`
+  String get pet {
+    return Intl.message('Pet', name: 'pet', desc: '', args: []);
+  }
+
+  /// `Walk`
+  String get walk {
+    return Intl.message('Walk', name: 'walk', desc: '', args: []);
+  }
+
+  /// `Welcome Back!`
+  String get welcomeBack {
+    return Intl.message(
+      'Welcome Back!',
+      name: 'welcomeBack',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

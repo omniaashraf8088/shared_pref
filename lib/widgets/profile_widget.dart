@@ -1,16 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:shared_pref/generated/l10n.dart';
 
 class Profilewidget extends StatelessWidget {
-   Profilewidget({super.key});
-  final listName =[
-    'Ahmed',
-    'Omar',   
-    'Ali',
-    'Mohamed',
-    'Youssef',
-    'Sayed',
-  ];
-  final listDate =[
+  Profilewidget({super.key});
+  final listName = ['Ahmed', 'Omar', 'Ali', 'Mohamed', 'Youssef', 'Sayed'];
+  final listDate = [
     '12 Jan,2020,6 Am :10 Am',
     '13 Jan,2020,6 Am :10 Am',
     '14 Jan,2020,6 Am :10 Am',
@@ -42,11 +36,11 @@ class Profilewidget extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               Text(
-                'Welcome Back !',
+                S.of(context).welcomeBack,
                 style: TextStyle(color: Colors.indigo.shade400, fontSize: 22),
               ),
               Text(
-                'Eng Omnia',
+                S.of(context).name.isNotEmpty ? 'Eng Omnia' : 'Eng Omnia',
                 style: TextStyle(
                   color: Colors.black,
                   fontSize: 28,
@@ -143,7 +137,7 @@ class Profilewidget extends StatelessWidget {
                         ElevatedButton(
                           onPressed: () {},
                           style: ElevatedButton.styleFrom(
-                             minimumSize: Size(140, 40),
+                            minimumSize: Size(140, 40),
                             backgroundColor: Colors.blueAccent,
                             shape: RoundedRectangleBorder(
                               borderRadius: BorderRadius.circular(20),
@@ -175,7 +169,7 @@ class Profilewidget extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 16),
-             
+
               Text(
                 'Next Appointments',
                 style: TextStyle(
@@ -192,7 +186,7 @@ class Profilewidget extends StatelessWidget {
                 itemBuilder: (context, index) {
                   return Card(
                     child: ListTile(
-                      leading:CircleAvatar(
+                      leading: CircleAvatar(
                         backgroundColor: Colors.blueAccent,
                         child: Text(
                           listName[index][0],
@@ -208,13 +202,10 @@ class Profilewidget extends StatelessWidget {
                         ),
                       ),
                       subtitle: Text(
-                       listDate[index],
-                        style: TextStyle(
-                          fontSize: 14,
-                          color: Colors.grey[600],
-                        ),
+                        listDate[index],
+                        style: TextStyle(fontSize: 14, color: Colors.grey[600]),
                       ),
-                      trailing: Icon(Icons.more_vert, color: Colors.grey[600] ),
+                      trailing: Icon(Icons.more_vert, color: Colors.grey[600]),
                     ),
                   );
                 },

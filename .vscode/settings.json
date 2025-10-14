@@ -1,0 +1,8 @@
+{
+    "cmake.ignoreCMakeListsMissing": true,
+    "shellcheck.enable": false,
+    "shellcheck.executablePath": "",
+    "files.associations": {
+        "*.sh": "shellscript"
+    }
+}

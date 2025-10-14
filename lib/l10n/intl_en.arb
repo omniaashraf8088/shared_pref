@@ -119,5 +119,11 @@
     "removedFromFavorites": "removed from favorites",
     "removeFromFavorites": "Remove from favorites",
     "failedToSaveFavorites": "Failed to save favorites",
-    "failedToSaveHistory": "Failed to save history"
+    "failedToSaveHistory": "Failed to save history",
+    "age": "Age",
+    "status": "Status",
+    "feed": "Feed",
+    "pet": "Pet",
+    "walk": "Walk",
+    "welcomeBack": "Welcome Back!"
 }
