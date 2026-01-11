@@ -1,16 +1,26 @@
-# shared_pref
+💾 Shared Preferences Example (Flutter)
+📌 About
+Shared Preferences Example is a simple Flutter project demonstrating how to use Shared Preferences to save and load persistent data locally on the device.
+This project can be used as a reference or starter when you want to store small pieces of data such as user settings, login status, or preferences.
 
-A new Flutter project.
+✨ Features
+English
+Save and load local data using Shared Preferences
+Simple UI for demonstrating storage/retrieval
+Flutter project structure ready for development
+Cross-platform (Android & iOS) support
 
-## Getting Started
+عربي
+تخزين البيانات محليًا باستخدام Shared Preferences
+واجهة مستخدم بسيطة لعرض طريقىة التخزين
+مشروع Flutter جاهز للتطوير
+يدعم Android و iOS
+📌 Description
+This project demonstrates how to:
+Store user data locally on the device
+Retrieve stored data when the app restarts
+Use Shared Preferences API in Flutter
+Great for settings, simple user sessions, or flag values that need persistence.
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+📄 License
+MIT License
